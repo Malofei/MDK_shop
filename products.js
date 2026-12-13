@@ -78,7 +78,7 @@ const PRODUCTS = [
     name: "Футболка Ведьмак",
     category: "tshirts",
     theme: "witcher",
-    price: 4000,
+    price: 3500,
     sizes: [
       "S",
       "M",
