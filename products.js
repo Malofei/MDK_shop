@@ -1,6 +1,6 @@
 // products.js
 // Каталог MDK Shop.
-// Файл сгенерирован ботом 17.11.2026 22:04. Правки удобнее делать через бота:
+// Файл сгенерирован ботом 13.12.2026 01:49. Правки удобнее делать через бота:
 // он пересоберёт этот файл целиком и приложит картинки.
 
 const CATEGORIES = [
@@ -24,7 +24,7 @@ const PRODUCTS = [
     name: "Футболка Berserk 1",
     category: "tshirts",
     theme: "berserk",
-    price: 4600,
+    price: 3500,
     sizes: [
       "S",
       "M",
@@ -256,24 +256,6 @@ const PRODUCTS = [
     images: [
       "images/prints/luffy1.webp",
       "images/prints/luffy2.webp"
-    ],
-  },
-  {
-    id: 14,
-    name: "Doflamingo",
-    category: "tshirts",
-    theme: "one-piece",
-    price: 3500,
-    sizes: [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    images: [
-      "images/prints/doflamingo-14-1.webp",
-      "images/prints/doflamingo-14-2.webp"
     ],
   },
 ];
