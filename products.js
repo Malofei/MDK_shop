@@ -1,6 +1,6 @@
 // products.js
 // Каталог MDK Shop.
-// Файл сгенерирован ботом 16.12.2026 18:38. Правки удобнее делать через бота:
+// Файл сгенерирован ботом 16.12.2026 18:50. Правки удобнее делать через бота:
 // он пересоберёт этот файл целиком и приложит картинки.
 
 const CATEGORIES = [
@@ -277,6 +277,25 @@ const PRODUCTS = [
       "images/prints/red-dead-redemption-14-2.webp"
     ],
     wheelImage: "images/prints/red-dead-redemption-14-wheel.webp",
+  },
+  {
+    id: 15,
+    name: "Doflamingo",
+    category: "tshirts",
+    theme: "one-piece",
+    price: 3500,
+    sizes: [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    images: [
+      "images/prints/doflamingo-15-1.webp",
+      "images/prints/doflamingo-15-2.webp"
+    ],
+    wheelImage: "images/prints/doflamingo-15-wheel.webp",
   },
 ];
 
