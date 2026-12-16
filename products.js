@@ -1,6 +1,6 @@
 // products.js
 // Каталог MDK Shop.
-// Файл сгенерирован ботом 13.12.2026 01:51. Правки удобнее делать через бота:
+// Файл сгенерирован ботом 16.12.2026 18:38. Правки удобнее делать через бота:
 // он пересоберёт этот файл целиком и приложит картинки.
 
 const CATEGORIES = [
@@ -16,6 +16,7 @@ const THEMES = [
   { slug: "dmc", title: "Devil May Cry", cover: "", info: "Коллекция по мотивам серии Devil May Cry" },
   { slug: "witcher", title: "The Witcher", cover: "", info: "Коллекция по мотивам «The Witcher»" },
   { slug: "one-piece", title: "One Piece", cover: "", info: "Коллекция по мотивам «One Piece»" },
+  { slug: "red-dead-redemption", title: "Red Dead Redemption", cover: "", info: "Коллекция по мотивам «Red Dead Redemption»" },
 ];
 
 const PRODUCTS = [
@@ -257,6 +258,25 @@ const PRODUCTS = [
       "images/prints/luffy1.webp",
       "images/prints/luffy2.webp"
     ],
+  },
+  {
+    id: 14,
+    name: "Red Dead Redemption",
+    category: "tshirts",
+    theme: "red-dead-redemption",
+    price: 3500,
+    sizes: [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    images: [
+      "images/prints/red-dead-redemption-14-1.webp",
+      "images/prints/red-dead-redemption-14-2.webp"
+    ],
+    wheelImage: "images/prints/red-dead-redemption-14-wheel.webp",
   },
 ];
 
