@@ -18,6 +18,7 @@ window.COLLECTION_ART = {
   "dmc":       { src: "images/logos/dmc.webp",       bg: "#0C0A0E" },
   "witcher":   { src: "images/logos/witcher.webp",   bg: "#0C0A0E", h: "74%" },
   "one-piece": { src: "images/logos/one-piece.webp", bg: "#0C0A0E" },
+  "red-dead-redemption": { src: "images/logos/red-dead-redemption.png", bg: "#0C0A0E" },
 };
 
 /* ---------- Принты для колеса на главной ----------
