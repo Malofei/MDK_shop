@@ -1,6 +1,6 @@
 // products.js
 // Каталог MDK Shop.
-// Файл сгенерирован ботом 16.12.2026 18:50. Правки удобнее делать через бота:
+// Файл сгенерирован ботом 20.12.2026 16:49. Правки удобнее делать через бота:
 // он пересоберёт этот файл целиком и приложит картинки.
 
 const CATEGORIES = [
@@ -296,6 +296,25 @@ const PRODUCTS = [
       "images/prints/doflamingo-15-2.webp"
     ],
     wheelImage: "images/prints/doflamingo-15-wheel.webp",
+  },
+  {
+    id: 16,
+    name: "Vergil",
+    category: "tshirts",
+    theme: "dmc",
+    price: 3500,
+    sizes: [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    images: [
+      "images/prints/vergil-16-1.webp",
+      "images/prints/vergil-16-2.webp"
+    ],
+    wheelImage: "images/prints/vergil-16-wheel.webp",
   },
 ];
 
