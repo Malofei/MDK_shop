@@ -20,6 +20,7 @@
 
   --shell: 1220px;
   --gap: 20px;
+  --radius-control: 999px;
 
   --font-display: "Unbounded", "Arial Black", "Helvetica Neue", system-ui, sans-serif;
   --font-text: "Golos Text", "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -100,6 +101,9 @@ button, input, select, textarea {
   font: inherit;
   color: inherit;
 }
+
+/* Все кнопки, включая создаваемые из каталога, имеют форму капсулы. */
+button { border-radius: var(--radius-control); }
 
 :focus-visible {
   outline: 3px solid var(--gold);
@@ -230,7 +234,7 @@ button, input, select, textarea {
   font-weight: 600;
   font-size: var(--fs-sm);
   cursor: pointer;
-  border-radius: 999px;
+  border-radius: var(--radius-control);
   transition: transform .12s var(--ease);
 }
 .cart-btn:active { transform: translateY(1px); }
@@ -255,7 +259,7 @@ button, input, select, textarea {
   justify-content: center;
   gap: 8px;
   padding: 13px 26px;
-  border-radius: 999px;
+  border-radius: var(--radius-control);
   border: 2px solid transparent;
   font-weight: 600;
   font-size: var(--fs-sm);
@@ -661,7 +665,7 @@ button, input, select, textarea {
 
 .filters__body { padding: 20px; }
 .filters__heading { font-size: var(--fs-lg); margin-bottom: 20px; }
-.filters__toggle { display: none; }
+.filters__toggle { display: none; border-radius: var(--radius-control); }
 
 .filters .chips {
   display: grid;
@@ -670,10 +674,10 @@ button, input, select, textarea {
 }
 
 .filters .chip {
-  border-radius: 0;
+  border-radius: var(--radius-control);
   text-align: left;
   min-height: 44px;
-  padding: 8px 12px;
+  padding: 8px 18px;
 }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
@@ -683,7 +687,7 @@ button, input, select, textarea {
   background: transparent;
   color: var(--muted);
   padding: 7px 16px;
-  border-radius: 999px;
+  border-radius: var(--radius-control);
   font-size: var(--fs-sm);
   font-weight: 600;
   cursor: pointer;
@@ -718,8 +722,8 @@ button, input, select, textarea {
   background: var(--panel);
   border: 2px solid var(--frame);
   color: var(--text);
-  padding: 10px 12px;
-  border-radius: 0;
+  padding: 10px 16px;
+  border-radius: var(--radius-control);
   appearance: none;
 }
 .field select {
@@ -830,7 +834,7 @@ button, input, select, textarea {
   border: 2px solid var(--frame-strong);
   background: transparent;
   color: var(--text);
-  border-radius: 999px;
+  border-radius: var(--radius-control);
   padding: 7px 15px;
   font-size: var(--fs-sm);
   font-weight: 600;
@@ -951,6 +955,7 @@ button, input, select, textarea {
   justify-self: start;   /* не растягиваться на всю ширину — заканчивается после «+» */
   align-items: center;
   border: 2px solid var(--frame);
+  border-radius: var(--radius-control);
 }
 .stepper button {
   width: 42px;
@@ -969,11 +974,12 @@ button, input, select, textarea {
   font-variant-numeric: tabular-nums;
 }
 
-.details { border-top: 2px solid var(--frame); }
-.details details { border-bottom: 2px solid var(--frame); }
+.details { display: grid; gap: 12px; }
 .details summary {
   cursor: pointer;
-  padding: 14px 0;
+  padding: 12px 18px;
+  border: 2px solid var(--frame);
+  border-radius: var(--radius-control);
   font-weight: 600;
   font-size: var(--fs-sm);
   list-style: none;
@@ -983,6 +989,7 @@ button, input, select, textarea {
 }
 .details summary::-webkit-details-marker { display: none; }
 .details summary::after { content: "+"; font-size: 1.2rem; color: var(--muted); }
+.details details[open] summary { margin-bottom: 12px; }
 .details details[open] summary::after { content: "–"; }
 .sizechart { padding-bottom: 16px; overflow-x: auto; }
 .sizechart table {
@@ -1071,7 +1078,7 @@ button, input, select, textarea {
 
 .cart-line__price { font-weight: 700; font-variant-numeric: tabular-nums; }
 
-.mini-stepper { display: inline-flex; align-items: center; border: 2px solid var(--frame); }
+.mini-stepper { display: inline-flex; align-items: center; border: 2px solid var(--frame); border-radius: var(--radius-control); }
 .mini-stepper button {
   width: 30px; height: 30px;
   background: transparent; border: 0; cursor: pointer; color: var(--text);
@@ -1081,14 +1088,13 @@ button, input, select, textarea {
 
 .cart-line__drop {
   background: none;
-  border: 0;
+  border: 2px solid var(--frame);
   color: var(--muted);
   font-size: var(--fs-xs);
   cursor: pointer;
-  padding: 0;
-  text-decoration: underline;
+  padding: 5px 12px;
 }
-.cart-line__drop:hover { color: var(--text); }
+.cart-line__drop:hover { color: var(--text); border-color: var(--frame-strong); }
 
 .cart__foot {
   border-top: 2px solid var(--frame-strong);
@@ -1243,6 +1249,7 @@ button, input, select, textarea {
   .mainnav::-webkit-scrollbar { display: none; }
   .catalog-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .catalog-sidebar { position: static; max-height: none; overflow: visible; }
+  .filters { border: 0; background: transparent; }
   .filters__heading { display: none; }
   .filters__toggle {
     display: flex;
@@ -1250,7 +1257,9 @@ button, input, select, textarea {
     justify-content: space-between;
     gap: 16px;
     min-height: 52px;
-    padding: 12px 16px;
+    padding: 12px 20px;
+    border: 2px solid var(--frame);
+    background: var(--panel);
     font-weight: 600;
     list-style: none;
     cursor: pointer;
@@ -1267,7 +1276,7 @@ button, input, select, textarea {
   }
   .filters[open] > .filters__toggle { border-bottom: 2px solid var(--frame); }
   .filters[open] > .filters__toggle::after { transform: rotate(225deg); }
-  .filters__body { padding: 16px; }
+  .filters__body { padding: 16px; margin-top: 12px; border: 2px solid var(--frame); background: var(--panel); }
   .filters .chips { display: flex; flex-wrap: wrap; margin-bottom: 20px; }
   .filters .chip { text-align: center; }
   .filters__row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
