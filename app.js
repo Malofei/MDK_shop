@@ -717,6 +717,12 @@ function renderHome() {
 const filters = { category: 'all', theme: 'all', query: '', sort: 'default' };
 
 function buildFilterControls() {
+  const panel = document.getElementById('catalogFilters');
+  const compactLayout = window.matchMedia('(max-width: 860px)');
+  const syncFilterPanel = () => { panel.open = !compactLayout.matches; };
+  syncFilterPanel();
+  compactLayout.addEventListener('change', syncFilterPanel);
+
   const chips = document.getElementById('categoryChips');
   chips.innerHTML = [{ slug: 'all', title: 'Всё' }, ...SECTIONS]
     .map((c) => `<button class="chip" type="button" data-category="${c.slug}" aria-pressed="false">${c.title}</button>`)

@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11-sidebar">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
 <body>
@@ -125,34 +125,44 @@
         <div class="page-head__logo tile-art" id="catalogLogo" hidden></div>
       </div>
 
-      <div class="filters" role="search">
-        <div class="chips" id="categoryChips" role="group" aria-label="Тип вещи"></div>
-        <div class="filters__row">
-          <label class="field field--search">
-            <span class="field__label">Поиск</span>
-            <input type="search" id="searchInput" placeholder="Название или номер" autocomplete="off">
-          </label>
-          <label class="field">
-            <span class="field__label">Коллекция</span>
-            <select id="themeSelect"></select>
-          </label>
-          <label class="field">
-            <span class="field__label">Сортировка</span>
-            <select id="sortSelect">
-              <option value="default">По умолчанию</option>
-              <option value="price-asc">Сначала дешевле</option>
-              <option value="price-desc">Сначала дороже</option>
-              <option value="name">По названию</option>
-            </select>
-          </label>
-        </div>
-        <p class="filters__count" id="resultCount" role="status"></p>
-      </div>
+      <div class="catalog-layout">
+        <aside class="catalog-sidebar" aria-label="Фильтры каталога">
+          <details class="filters" id="catalogFilters" open>
+            <summary class="filters__toggle">Фильтры</summary>
+            <div class="filters__body" role="search" aria-label="Поиск товаров">
+              <h2 class="filters__heading">Фильтры</h2>
+              <div class="chips" id="categoryChips" role="group" aria-label="Тип вещи"></div>
+              <div class="filters__row">
+                <label class="field field--search">
+                  <span class="field__label">Поиск</span>
+                  <input type="search" id="searchInput" placeholder="Название или номер" autocomplete="off">
+                </label>
+                <label class="field">
+                  <span class="field__label">Коллекция</span>
+                  <select id="themeSelect"></select>
+                </label>
+                <label class="field">
+                  <span class="field__label">Сортировка</span>
+                  <select id="sortSelect">
+                    <option value="default">По умолчанию</option>
+                    <option value="price-asc">Сначала дешевле</option>
+                    <option value="price-desc">Сначала дороже</option>
+                    <option value="name">По названию</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+          </details>
+        </aside>
 
-      <div class="grid" id="catalogGrid"></div>
-      <div class="empty" id="catalogEmpty" hidden>
-        <p>Под эти условия ничего не подошло.</p>
-        <button class="btn btn--ghost" type="button" id="resetFilters">Сбросить фильтры</button>
+        <div class="catalog-results">
+          <p class="filters__count" id="resultCount" role="status"></p>
+          <div class="grid" id="catalogGrid"></div>
+          <div class="empty" id="catalogEmpty" hidden>
+            <p>Под эти условия ничего не подошло.</p>
+            <button class="btn btn--ghost" type="button" id="resetFilters">Сбросить фильтры</button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -246,6 +256,6 @@
 
 <script src="products.js?v=6"></script>
 <script src="art.js?v=logos-11-rdr2"></script>
-<script src="app.js?v=wheel-9"></script>
+<script src="app.js?v=sidebar-10"></script>
 </body>
 </html>
